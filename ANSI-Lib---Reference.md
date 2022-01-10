@@ -684,9 +684,9 @@ With this method you can define the application menus.
 INPUT
 * name : the menu name
 * items : a table composed by menu entries, each entry must have the following structure
- * command : the command string the user has to type to select that entry
- * description : the menu entry's description
- * callback : a callback function or a string with a submenu namepreviously defined using :MenuAdd() method
+  * command : the command string the user has to type to select that entry
+  * description : the menu entry's description
+  * callback : a callback function or a string with a submenu namepreviously defined using :MenuAdd() method
 
 NOTES
 
