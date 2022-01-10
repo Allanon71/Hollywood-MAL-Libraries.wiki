@@ -18,11 +18,14 @@
 #  MACROS and STYLES
    All recognized ANSI sequences are stored in the table Ansi.Code, this table is indexed with the sequence name, for each sequence a macro
  string has been defined to simplify the use of the escape codes, for example:
-   `Ansi.Code.FgBlack` => Holds the escape sequence needed to set the foreground color to black, you can use this code in your strings like this:
-   `Local myBlackText = Ansi.Code.FgBlack .. "Black world!"`
- But you can also use macro strings like this:
-   `Local myBlackText = "~{FBLK}Black world!"`
 
+   `Ansi.Code.FgBlack` => Holds the escape sequence needed to set the foreground color to black, you can use this code in your strings like this:
+
+   `Local myBlackText = Ansi.Code.FgBlack .. "Black world!"`
+
+ But you can also use macro strings like this:
+
+   `Local myBlackText = "~{FBLK}Black world!"`
 
 ## :: ANSI ::
 * Ansi.GetClearCharacters()
