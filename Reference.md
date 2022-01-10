@@ -1,4 +1,4 @@
-### REFERENCE
+# REFERENCE
 
 ## VARIABLES
 All variables, tables and functions are mapped on the ANSI table, here is a list of variables used by the library:
@@ -167,3 +167,27 @@ Term.QuoteColor   = { Bg = Ansi.Code.BgBlack, Fg = Ansi.Code.FgRed,     Bold = T
 Term.PromptColor  = { Bg = Ansi.Code.BgRed, Fg = Ansi.Code.FgWhite, Bold = True,  Italic = True,  Underline = False }
 Term.Size         = { Rows = 25, Columns = 80 }
 ```
+
+### Term.SetTermSize(r, c, color)
+Returns a string to set the terminal mode.
+
+INPUT
+* r : number of rows
+* c : number of columns
+* color : 1=Color mode, 0=Black&White mode
+
+OUTPUT
+* s : a string you have to print to the terminal to set it up
+
+NOTES
+Not all terminals supports this escape sequence.
+
+### Term.GetSize()
+Retrieve the terminal size.
+
+OUTPUT
+* r : how many rows the terminal supports
+* c : how many columns the terminal supports
+
+NOTES
+Not all terminals supports this command, if you execute this command from non-Linux systems the function will return the default sizes or the sizes you have set with `Term.SetTermSize(r, c, color)`
