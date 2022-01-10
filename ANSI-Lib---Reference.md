@@ -132,10 +132,12 @@ Ansi.Code    =              ; List of all escape codes
      ;--- QUOTE SET ---                                     ;~{QUOT}
      ;--- PROMPT SET ---                                    ;~{PROM}
      }
+```
 
 ***
 
-; FOREGROUND COLORS
+## FOREGROUND COLORS
+```
 Ansi.FgColor =
   { Ansi.Code.FgBlack,
     Ansi.Code.FgRed,
@@ -145,10 +147,12 @@ Ansi.FgColor =
     Ansi.Code.FgMagenta,
     Ansi.Code.FgCyan,
     Ansi.Code.FgWhite }
+```
 
 ***
 
-; BACKGROUND COLORS
+## BACKGROUND COLORS
+```
 Ansi.BgColor =
   { Ansi.Code.BgBlack,
     Ansi.Code.BgRed,
@@ -158,10 +162,11 @@ Ansi.BgColor =
     Ansi.Code.BgMagenta,
     Ansi.Code.BgCyan,
     Ansi.Code.BgWhite }
+```
 
 ***
 
-; DEFINITION OF THE PREDEFINED STYLES
+## PREDEFINED STYLES
 Term = {}
 Term.AnsiMode     = False
 Term.NormalColor  = { Bg = Ansi.Code.BgBlack, Fg = Ansi.Code.FgWhite,   Bold = False, Italic = False, Underline = False }
@@ -175,6 +180,8 @@ Term.Size         = { Rows = 25, Columns = 80 }
 ```
 
 ***
+
+## FUNCTIONS
 
 ### Term.SetTermSize(r, c, color)
 Returns a string to set the terminal mode.
@@ -473,6 +480,6 @@ Clear the terminal window
 
 ***
 
-
+## TERM APP OBJECT
 
 
