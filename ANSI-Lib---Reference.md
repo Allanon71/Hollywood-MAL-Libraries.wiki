@@ -202,6 +202,7 @@ Not all terminals supports this escape sequence.
 ***
 
 ### Term.GetSize()
+**ACTUALLY NEED TESTING**
 Retrieve the terminal size.
 
 OUTPUT
@@ -601,6 +602,29 @@ OUTPUT
 
 ***
 
+### Term.App:_DrawMenuState(txt)
+INTERNAL : Used to draw the menu navigation bar
+
+***
+
+### Term.App:_DrawStatus(txt)
+INTERNAL : Used to draw the 'txt' text into the status line
+Use the :SetStatus() method
+
+***
+
+### Term.App:_Drawinfo(txt)
+INTERNAL : Used to draw the 'txt' text into the infoline
+Use the :SetInfo() method
+
+***
+
+### Term.App:_DrawWarning(txt)
+INTERNAL : Used to draw the 'txt' text into the warning line
+Use the :SetWarning() method
+
+***
+
 ### Term.App:_FullWidth(txt, align)
 Add spaces to the given 'txt' to obtain a full width string.
 
@@ -635,3 +659,39 @@ INPUT
 * txt : text to print in the info line
 
 ***
+
+### Term.App:ClearInfo()
+Used to clear the info line
+
+***
+
+### Term.App:SetWarning(txt) 
+Sets the warning line with the given 'txt' text
+
+INPUT
+* txt : text to print in the warning line
+
+***
+
+### Term.App:ClearWarning()
+Used to clear the warning line
+
+***
+
+### Term.App:MenuAdd(name, items)
+With this method you can define the application menus.
+
+INPUT
+* name : the menu name
+* items : a table composed by menu entries, each entry must have the following structure
+ * command : the command string the user has to type to select that entry
+ * description : the menu entry's description
+ * callback : a callback function or a string with a submenu namepreviously defined using :MenuAdd() method
+
+NOTES
+
+If command is an empty string it will be interpreted as an header/separator
+
+***
+
+
