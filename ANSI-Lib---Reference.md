@@ -167,6 +167,7 @@ Ansi.BgColor =
 ***
 
 ## PREDEFINED STYLES
+```
 Term = {}
 Term.AnsiMode     = False
 Term.NormalColor  = { Bg = Ansi.Code.BgBlack, Fg = Ansi.Code.FgWhite,   Bold = False, Italic = False, Underline = False }
