@@ -133,6 +133,8 @@ Ansi.Code    =              ; List of all escape codes
      ;--- PROMPT SET ---                                    ;~{PROM}
      }
 
+***
+
 ; FOREGROUND COLORS
 Ansi.FgColor =
   { Ansi.Code.FgBlack,
@@ -144,6 +146,8 @@ Ansi.FgColor =
     Ansi.Code.FgCyan,
     Ansi.Code.FgWhite }
 
+***
+
 ; BACKGROUND COLORS
 Ansi.BgColor =
   { Ansi.Code.BgBlack,
@@ -154,6 +158,8 @@ Ansi.BgColor =
     Ansi.Code.BgMagenta,
     Ansi.Code.BgCyan,
     Ansi.Code.BgWhite }
+
+***
 
 ; DEFINITION OF THE PREDEFINED STYLES
 Term = {}
@@ -183,6 +189,8 @@ OUTPUT
 
 NOTES
 Not all terminals supports this escape sequence.
+
+***
 
 ### Term.GetSize()
 Retrieve the terminal size.
@@ -226,3 +234,153 @@ Ansi.Set(True, { 30, 60 })
 ```
 
 ***
+
+### Ansi.GetDeleteLines(lines)
+Return the escape sequence to delete <lines> rows.
+
+INPUT
+* lines : How many lines we have to delete
+
+OUTPUT
+* s : String with the requested ANSI escape sequence
+
+***
+
+### Ansi.GetInsertBlankLines(lines)
+Return the escape sequence to insert <lines> blank rows.
+
+INPUT
+* lines : How many blank lines we have to insert
+
+OUTPUT
+* result : String with the requested ANSI escape sequence
+
+***
+
+### Ansi.GetClearCharacters(chars)
+Returns a string with the ANSI escape sequence needed to clear 'chars' characters.
+
+INPUT
+* chars : How many charaters we have to clear
+
+OUTPUT
+* result : String with the requested ANSI escape sequence
+
+***
+
+### Ansi.GetInsertCharacters(chars)
+Return the escape sequence to insert <chars> characters.
+
+INPUT
+* chars : How many charaters we have to insert
+
+OUTPUT
+* result : String with the requested ANSI escape sequence
+
+***
+
+### Ansi.GetDeleteCharacters(chars)
+Return the escape sequence to delete <chars> characters.
+
+INPUT
+* chars : How many charaters we have to delete
+
+OUTPUT
+* result : String with the requested ANSI escape sequence
+
+***
+
+### Ansi.GetCursorMove(row, column)
+Return the escape sequence to move the cursor to (row, column).
+
+INPUT
+* row : Row position
+* column : Column position
+
+OUTPUT
+* result : String with the requested ANSI escape sequence
+
+***
+
+### Ansi.GetCursorUp(lines)
+Return the escape sequence to move the cursor up <lines> lines.
+
+INPUT
+* lines : How many lines we want to move the cursor up
+
+OUTPUT
+* result : String with the requested ANSI escape sequence
+
+***
+
+### Ansi.GetCursorDown(lines)
+Return the escape sequence to move the cursor down <lines> lines.
+
+INPUT
+* lines : How many lines we want to move the cursor down
+
+OUTPUT
+* result : String with the requested ANSI escape sequence
+
+***
+
+### Ansi.GetCursorRight(columns)
+Return the escape sequence to move the cursor right <columns> chars.
+
+INPUT
+* columns : How many columns we want to move the cursor to the right
+
+OUTPUT
+* result : String with the requested ANSI escape sequence
+
+***
+
+### Ansi.GetCursorLeft(columns)
+Return the escape sequence to move the cursor left 'columns' chars.
+
+INPUT
+* columns : How many columns we want to move the cursor to the left
+
+OUTPUT
+* result : String with the requested ANSI escape sequence
+
+***
+
+### Term.getInput(t, wordwrap, linefeed, maxLen)
+Listen to stdin for a keypress
+
+INPUT
+* t : Message for the user
+* wordwrap : TRUE to enable the wordwrap
+* linefeed : TRUE to add a line feed at the end of he message
+* maxLen : Max number of characters to read (default=1)
+
+OUTPUT
+* result : User's answer
+
+NOTES
+Right now the input need to be confirmed with the enter key.
+
+***
+
+### Term.Input(t, wordwrap, linefeed)
+Prompt the user with a message.
+
+INPUT
+* t : Message for the user
+* wordwrap : TRUE to enable the wordwrap
+* linefeed : TRUE to add a line feed at the end of the message
+
+OUTPUT
+* result : User's answer
+
+***
+
+
+
+
+
+
+
+
+
