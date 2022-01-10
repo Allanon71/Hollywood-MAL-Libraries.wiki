@@ -168,6 +168,8 @@ Term.PromptColor  = { Bg = Ansi.Code.BgRed, Fg = Ansi.Code.FgWhite, Bold = True,
 Term.Size         = { Rows = 25, Columns = 80 }
 ```
 
+***
+
 ### Term.SetTermSize(r, c, color)
 Returns a string to set the terminal mode.
 
@@ -191,3 +193,36 @@ OUTPUT
 
 NOTES
 Not all terminals supports this command, if you execute this command from non-Linux systems the function will return the default sizes or the sizes you have set with `Term.SetTermSize(r, c, color)`
+
+***
+
+### Ansi.GetRndFgColor()
+Returns a random foreground color
+
+OUTPUT
+* s : A string you can use to setup a random foreground color
+
+***
+
+### Ansi.GetRndBgColor()
+Returns a random background color
+
+OUTPUT
+* s : A string you can use to setup a random background color
+
+***
+
+### Ansi.Set(value, termSize)
+Switch ansi mode on or off and adjust the terminal size in characters.
+
+INPUT
+* value : True|False, True enables ansi mode, False disables it
+* termSize : Optional table you can pass to set the default terminal size in characters.
+
+EXAMPLE
+The following command switch on the ansi mode and set the terminal size to the default size of 30 rows and 60 columns:
+```
+Ansi.Set(True, { 30, 60 })
+```
+
+***
