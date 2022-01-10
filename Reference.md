@@ -379,7 +379,34 @@ OUTPUT
 
 ***
 
+### Term.PrintAt(r, c, txt)
+Print a string to the terminal.
 
+INPUT
+* t : Message to print
+* wordwrap : TRUE to enable wordwrap (default=True)
+* newlineoffset : Offset to the right when a newline occurs (default=0)
+* linefeed : TRUE to add a final linefeed (default=True)
+* _INTERNAL getdata : Used by the input routine_
+
+NOTES
+
+This function supports all the string shortcuts like ~{BLD+}, ~{BLD-}, etc..
+
+***
+
+### Term.Draw.FBox(options)
+Draw a filled box
+
+INPUT
+* options : a table with the following fields
+  * row : starting row position
+  * column : starting column position
+  * width : box width in characters
+  * height : box height in characters
+  * color : box color (optional)
+
+***
 
 
 
