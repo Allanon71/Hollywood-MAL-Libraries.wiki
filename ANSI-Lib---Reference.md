@@ -610,3 +610,28 @@ INPUT
 
 ***
 
+### Term.App:_DrawHeader()
+Used internally to draw the application's header
+
+***
+
+### Term.App:SetStatus(txt)
+Sets the status line with the given 'txt' text
+
+INPUT
+* txt : text to print in the status line
+
+***
+
+### Term.App:ClearStatus()
+Used to clear the status line
+
+***
+
+### Term.App:SetInfo(txt) 
+Sets the info line with the given 'txt' text
+
+INPUT
+* txt : text to print in the info line
+
+***
