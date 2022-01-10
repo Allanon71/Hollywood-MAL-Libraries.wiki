@@ -6,6 +6,11 @@
    Of course you need that your host system console is able to understand ANSI ascape codes, but almost any OS is able to do that… except 
  Windows! For the Windows OS you need to install any thirdy party application to accomplish the task, on my development machine, running
  Windows 10, I’m using ansicon program to make use of ANSI codes.
+
+IMPORTANT!
+Don't forget to set this line in your source since most of the output is generated using the `DebugPrint()` command:
+
+`@OPTIONS { ConsoleMode = True }`
  
 #  ANSI Functions
    All ANSI related functions are mapped on the Ansi table. These functions are used to retrieve ANSI escape sequences to accomplish 
