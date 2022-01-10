@@ -1,1 +1,1 @@
-Welcome to the Hollywood-MAL-Libraries wiki!
+Welcome to the Hollywood-MAL Libraries wiki!
