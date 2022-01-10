@@ -436,6 +436,43 @@ INPUT
 
 ***
 
+### Term.Draw.VLine(options)
+Draw an verticalline
+
+INPUT
+* options : a table with the following fields
+  * row : starting vertical position
+  * column : starting horizontal position
+  * length : line lenght in characters
+  * color : line color
+  * type : line type, can be 'light' or 'full'
+
+***
+
+### Term.Line(character, style)
+Draw a line with the <character> line and the given 'style'.
+
+INPUT
+* character: Character used to draw the line
+* style : Character style, supports also string shortcuts, default is '~{NORM}'
+
+***
+
+### Term.CTLine(character, txt, style)
+Draw a line with the given 'character' and center on it the given 'txt' text with the specified 'style'.
+
+INPUT
+* character : Character used to draw the line
+* txt : Text to center
+* style : Character style, supports also string shortcuts, default is '~{NORM}'
+
+***
+
+### Term.Clear()
+Clear the terminal window
+
+***
+
 
 
 
