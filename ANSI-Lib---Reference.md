@@ -591,3 +591,22 @@ Here is a brief description of what's stored inside this class:
     }
 ```
 
+***
+
+### Term.App:New()
+Returns a new `Term.App` object you can use as a basis for your applications.
+
+OUTPUT
+* termAppObj : A new Term App Object
+
+***
+
+### Term.App:_FullWidth(txt, align)
+Add spaces to the given 'txt' to obtain a full width string.
+
+INPUT
+* txt : source text
+* align : text alignment, 1=left, -1=right
+
+***
+
