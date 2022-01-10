@@ -481,6 +481,113 @@ Clear the terminal window
 
 ***
 
-## TERM APP OBJECT
+## TERM APP CLASS
+This class offers several method to let you quickly build terminal applications, if you look at the class definition, which is stored in the `Term.App` table, you can edit the default values of the offered unftionalities editing them.
+Here is a brief description of what's stored inside this class:
 
+```
+  { Name = "",            ; Application Name
+    Version = "",         ; App version
+    Build = "",           ; App Build
+    Copyright = "",       ; Copyright Owner
+    
+    TermSize = { 25, 40 },; Terminal size (rows, columns)
+    
+    Menu = { },           ; Table of all available menus
+    MenuHistory = { },    ; Table to track the menu levels
+    
+    Layout =              ; Table to define the application layout
+      { Header = 
+        { Value = "{AppName} v{AppVersion} ({AppBuild}) - {Copyright}",
+          Color = Ansi.Code.BoldOn .. Ansi.Code.FgYellow .. Ansi.Code.BgBlue,
+          Row = 1
+          },
+        Info =    ; Used only by the GridView
+        { Value = "",
+          Color = Ansi.Code.BoldOn .. Ansi.Code.FgWhite .. Ansi.Code.BgGreen,
+          Row = -1
+          },
+        Status =
+        { Value = "",
+          Color = Ansi.Code.BoldOn .. Ansi.Code.FgCyan .. Ansi.Code.BgBlue,
+          Row   = -1
+          },
+        Warning =
+        { Value = "",
+          Color = Ansi.Code.BoldOn .. Ansi.Code.FgYellow .. Ansi.Code.BgRed,
+          Row = -1 },
+        MenuState =       ; Row to show the menu navigation
+        { Value = "",
+          Color = Ansi.Code.BoldOn .. Ansi.Code.FgWhite .. Ansi.Code.BgCyan,
+          Row = 2,
+          ArrowChar = Chr(187), ;" > ",
+          ArrowColor = Ansi.Code.FgYellow .. Ansi.Code.BgBlack
+          },
+        Prompt =          ; Prompt menu definition
+        { Row = 22,
+          Column = 1,
+          Prefix = " ",
+          Postfix = ": ",
+          Color = Ansi.Code.BoldOff .. Ansi.Code.FgBlack .. Ansi.Code.BgWhite,
+          Value = "Command",
+          UserInputColor = Ansi.Code.BoldOn .. Ansi.Code.FgYellow .. Ansi.Code.BgBlack
+          },
+        Message =
+        { firstRow = 3,
+          vLenght = 18,
+          Color = Ansi.Code.BoldOff .. Ansi.Code.FgWhite .. Ansi.Code.BgBlue,
+          BgColor = Ansi.Code.BoldOff .. Ansi.Code.FgBlue .. Ansi.Code.BgBlue,
+          TextColor = Ansi.Code.BoldOn .. Ansi.Code.FgWhite .. Ansi.Code.BgBlue
+          },
+        MenuItems =       ; Defines how to render menu items
+        { firstRow = 4,
+          vLength  = 15,
+          Command =
+          { Length = 5,
+            Color = Ansi.Code.BoldOn .. Ansi.Code.FgWhite .. Ansi.Code.BgBlue,
+            Column1 = 2,
+            Column2 = 41 
+            },
+          Desc =
+          { Length = 30,
+            Color = Ansi.Code.BoldOn .. Ansi.Code.FgWhite .. Ansi.Code.BgBlack,
+            Column1 = 8,
+            Column2 = 47,
+            tag1 =
+              { symbol = ":G:", code = Ansi.Code.FgGreen }
+            },
+          Header =
+          { Color = Ansi.Code.BoldOn .. Ansi.Code.FgYellow .. Ansi.Code.BgMagenta
+            },
+          Empty =
+          { DrawLine = True,
+            Color = Ansi.Code.BoldOff .. Ansi.Code.FgWhite .. Ansi.Code.BgBlack
+            },
+          VLines =
+          { DrawLine = True,
+            Color = Ansi.Code.BoldOff .. Ansi.Code.FgWhite .. Ansi.Code.BgBlack
+            }
+          },
+        TextMsg =
+          { Hilight = Ansi.Code.BoldOn .. Ansi.Code.FgYellow .. Ansi.Code.BgBlue,
+            Normal  = Ansi.Code.BoldOn .. Ansi.Code.FgWhite .. Ansi.Code.BgBlue
+            },
+        GridView =
+          { Color =
+            { HeaderBg   = Ansi.Code.BgGreen,
+              HeaderFg   = Ansi.Code.BoldOn .. Ansi.Code.FgYellow,
+              HeaderLine = Ansi.Code.BoldOn .. Ansi.Code.FgCyan .. Ansi.Code.BgBlack,
+              DataArea   = Ansi.Code.FgBlack,
+              Hilighted  = Ansi.Code.BoldOn .. Ansi.Code.FgYellow .. Ansi.Code.BgBlue,
+              Normal     = Ansi.Code.BoldOff .. Ansi.Code.FgWhite .. Ansi.Code.BgBlack,
+              PromptPre  = Ansi.Code.BoldOn .. Ansi.Code.FgYellow .. Ansi.Code.BgMagenta,
+              PromptPost = Ansi.Code.BoldOn .. Ansi.Code.FgGreen .. Ansi.Code.BgBlack,
+              },
+            VLines = True,
+            Row = 22,
+            }
+        }
+  
+    }
+```
 
