@@ -1,4 +1,4 @@
-### ANSI Lib
+# ANSI Lib
    ANSI lib is an include file for Hollywood that will help you to manage ANSI escape codes so you can print colored text in the console 
  of your host system.
    I’ve developed this library to have an invaluable help while I’m debugging applications because this way I’m able to spot on the fly 
