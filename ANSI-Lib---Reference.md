@@ -408,8 +408,33 @@ INPUT
 
 ***
 
+### Term.Draw.Box(options)
+Draw an empty box
 
+INPUT
+* options : a table with the following fields
+  * row : starting row position
+  * column : starting column position
+  * width : box width in characters
+  * height : box height in characters
+  * color : box color (optional)
+  * type : line type, only 'light' (default) is supported
+  * angles : angles type, 'squared' (default) or 'rounded'
 
+***
+
+### Term.Draw.HLine(options)
+Draw an horizontal line
+
+INPUT
+* options : a table with the following fields
+  * row : starting vertical position
+  * column : starting horizontal position
+  * length : line lenght in characters
+  * color : line color
+  * type : line type, can be 'light' or 'full'
+
+***
 
 
 
