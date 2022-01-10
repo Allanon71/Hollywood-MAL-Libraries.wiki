@@ -188,6 +188,7 @@ OUTPUT
 * s : a string you have to print to the terminal to set it up
 
 NOTES
+
 Not all terminals supports this escape sequence.
 
 ***
@@ -200,6 +201,7 @@ OUTPUT
 * c : how many columns the terminal supports
 
 NOTES
+
 Not all terminals supports this command, if you execute this command from non-Linux systems the function will return the default sizes or the sizes you have set with `Term.SetTermSize(r, c, color)`
 
 ***
@@ -359,6 +361,7 @@ OUTPUT
 * result : User's answer
 
 NOTES
+
 Right now the input need to be confirmed with the enter key.
 
 ***
