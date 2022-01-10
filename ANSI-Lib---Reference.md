@@ -776,4 +776,37 @@ OUTPUT
 
 ***
 
+### Term.App:ShowMenu(menuEntry)
+Show the specified menu entry, in a normal situation you have to display the first menu you have defined and the linked submenu will be displayed automatically when the user select them.
 
+INPUT
+* menuEntry : name of the menu to show
+
+***
+
+### Term.App:Progress(txt, vcurr, vmax)
+Simple progress display used to monitor long activities and give the user a visual feedback.
+
+INPUT
+* txt : The message to show
+* vcurr : current value of the operation
+* vmax : maximum value
+
+NOTES
+
+The progree display will be showed in the status line.
+
+***
+
+### Term.App:Start(menuEntry)
+When you have defined all your menu entries you need to call this method to start the system and the automatic menu management.
+
+INPUT
+* menuEntry : the name of the first menu you want to display
+
+***
+
+### Term.TEST()
+This function is used to test the library and to include some examples.
+
+***
