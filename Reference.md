@@ -4,10 +4,15 @@
 All variables, tables and functions are mapped on the ANSI table, here is a list of variables used by the library:
 
 `Ansi = {}` : Main library table
+
 `Ansi.Version = "1.4"` : Library version
+
 `Ansi.Build   = "10/01/2022"` : Build/Release date
+
 `Ansi.Escape  = "\27"` : Escape code
+
 `Ansi.Code    =` : List of all escape codes
+
    `{ Reset            = Ansi.Escape ..  "[0m",              ;~{RSET}`
      `BoldOn           = Ansi.Escape ..  "[1m",              ;~{BLD+}`
      `DimOn            = Ansi.Escape ..  "[2m",              ;~{DIM+}`
