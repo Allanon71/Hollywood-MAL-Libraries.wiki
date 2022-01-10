@@ -634,8 +634,24 @@ INPUT
 
 ***
 
+### Term.App:_FixedWidth(txt, size, align)
+Returns a string with the length equal to 'size' adding spaces to the 'txt' text.
+If the text is longer that the specified size the a sign '»' or '«' or both will be added to indicate that the string to display is incomplete.
+
+INPUT
+* txt : text to process
+* size : desired size in characters
+* align : 1=left, 0=center, -1=right
+
+***
+
 ### Term.App:_DrawHeader()
 Used internally to draw the application's header
+
+***
+
+### Term.App:_DrawMenuItems(menuEntry)
+INTERNAL method used to draw menu entries
 
 ***
 
@@ -691,6 +707,72 @@ INPUT
 NOTES
 
 If command is an empty string it will be interpreted as an header/separator
+
+***
+
+### Term.App:alignNumber(value, decimals, size)
+Returns a string with the specified 'value' number aligned and with the specified decimal places.
+
+INPUT
+* value : number to process
+* decimals : how many decimal places are needed
+* size : length of the desired string in characters
+
+***
+
+### Term.App:ShowMessage(txt, waitkey, wordwrap)
+Show a message.
+
+INPUT
+* txt : message text
+* waitkey : True (default) to wait for neter key to be pressed, this will automatically print the string 'HIT ENTER TO CONTINUE' at the bottom of the 
+message box.
+* wordwrap : True (default) to worwrap the message text.
+
+***
+
+### Term.App:GridView(data, columns, headers, positions, callback, info, formats)
+Show the given data in a grid view, also allow the user to select items and perform actions attached to the 'callback' function.
+
+INPUT
+* data : A table of all columns, each column with its data records
+* columns : Column names (use the sign '>' to left align the column contents)
+* headers : Column headers
+* positions : Column positions, you can specify the last position which determines the end position of the last column
+* callback : Callback function to call when a row is selected
+* info : Custom info text to put into the info line
+* formats : Optional table to represent columns (default format is '%s')
+
+NOTES
+
+Default key to interact with this control are:
+* Move down 1 row : s
+* Move down one page : S
+* Move up one row : w
+* Move up one page : W
+* Move left one column : d
+* Move left one page : D
+* Move right one column : d
+* Move right one page : D
+* Select item : SPACE
+* Find data : f
+* Find next : F
+* Exit from the grid view : Q
+
+IMPORTANT:
+Due to a limitation of Hollywood the keypresses must be confirmed with the ENTER key.
+
+***
+
+### Term.App:ShowInput(txt, req)
+Request the user to type some input.
+
+INPUT
+* txt : Message to show in the text box
+* req : Message to show in the input line
+
+OUTPUT
+* answer : the text typed by the user
 
 ***
 
